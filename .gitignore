@@ -1,0 +1,22 @@
+# Wails build output (produced by `wails build`; release binaries go to GitHub Releases)
+build/bin/
+build/windows/installer/tmp/
+
+# Editor / OS junk
+.idea/
+.vscode/
+*.swp
+*~
+Thumbs.db
+desktop.ini
+
+# Go test artifacts
+*.test
+*.out
+
+# Node (if ever added)
+node_modules/
+
+# Local env / secrets
+.env
+.env.*

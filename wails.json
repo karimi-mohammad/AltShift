@@ -1,0 +1,18 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "AltShift",
+  "outputfilename": "AltShift",
+  "wailsjsdir": "./frontend",
+  "author": {
+    "name": "Mohammad Karimi",
+    "email": "karimi.mohammad.iran@gmail.com"
+  },
+  "info": {
+    "productName": "AltShift",
+    "productVersion": "1.0.0",
+    "companyName": "Mohammad Karimi",
+    "copyright": "Copyright (c) 2026 Mohammad Karimi - MIT License",
+    "fileDescription": "AltShift - تبدیل سریع کیبورد فارسی و انگلیسی",
+    "comments": "Convert selected text typed with the wrong keyboard layout (Persian/English)."
+  }
+}

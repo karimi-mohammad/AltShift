@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>AltShift</title>
+    <link href="/main.css" rel="stylesheet"/>
+</head>
+<body>
+<div class="app">
+    <header class="header">
+        <div class="brand">
+            <div class="brand-icon" aria-hidden="true"><img src="assets/app-icon.png" alt=""/></div>
+            <div class="brand-text">
+                <h1>AltShift</h1>
+                <p class="tagline">تصحیح سریع زبان کیبورد</p>
+            </div>
+        </div>
+        <div class="status-pill" id="statusPill">
+            <span class="dot" id="statusDot"></span>
+            <span id="statusText">فعال</span>
+        </div>
+    </header>
+
+    <main class="content">
+        <section class="card">
+            <h2>کلید میانبر</h2>
+            <p class="hint">هر جا در ویندوز متنی انتخاب کردید، این کلیدها را بزنید تا متن بین فارسی و انگلیسی برگردد.</p>
+            <div class="hotkey-row">
+                <div class="hotkey-display" id="hotkeyDisplay" role="button" tabindex="-1" title="برای تغییر، روی این کادر کلیک کنید و سپس ترکیب جدید را بزنید">Ctrl + Alt + K</div>
+                <button class="btn ghost" id="btnResetHotkey" type="button" title="بازگشت به مقدار پیش‌فرض">پیش‌فرض</button>
+            </div>
+            <p class="hotkey-capture-hint" id="captureHint" hidden>ترکیب جدید را روی کیبورد فشار دهید… (Esc برای لغو)</p>
+            <p class="error" id="hotkeyError" hidden></p>
+        </section>
+
+        <section class="card">
+            <h2>جهت تبدیل</h2>
+            <div class="segmented" id="modeGroup" role="radiogroup" aria-label="جهت تبدیل">
+                <button type="button" data-mode="auto" role="radio" aria-checked="true">خودکار</button>
+                <button type="button" data-mode="en2fa" role="radio" aria-checked="false">انگلیسی ← فارسی</button>
+                <button type="button" data-mode="fa2en" role="radio" aria-checked="false">فارسی ← انگلیسی</button>
+            </div>
+            <p class="hint" id="modeHint">زبان متن به‌طور خودکار تشخیص داده می‌شود.</p>
+        </section>
+
+        <section class="card">
+            <h2>روش کار</h2>
+            <div class="segmented" id="methodGroup" role="radiogroup" aria-label="روش کار">
+                <button type="button" data-method="selection" role="radio" aria-checked="true">جایگزینی متن انتخاب‌شده</button>
+                <button type="button" data-method="clipboard" role="radio" aria-checked="false">فقط کلیپ‌بورد</button>
+            </div>
+            <p class="hint" id="methodHint">متن انتخاب‌شده کپی، تبدیل و در همان محل جایگزین می‌شود.</p>
+        </section>
+
+        <section class="card">
+            <h2>امتحان کن</h2>
+            <div class="playground">
+                <textarea id="testInput" placeholder="مثلاً بنویسید: sghl hkdn" spellcheck="false"></textarea>
+                <button class="btn primary" id="btnTestConvert" type="button">تبدیل</button>
+            </div>
+            <div class="playground-result" id="testResult" aria-live="polite"></div>
+        </section>
+
+        <section class="card">
+            <h2>گزینه‌ها</h2>
+            <label class="switch-row">
+                <span>
+                    <strong>فعال بودن کلید میانبر</strong>
+                    <small>با خاموش کردن، کلید میانبر ثبت نمی‌شود.</small>
+                </span>
+                <input type="checkbox" id="enabledToggle" class="switch"/>
+            </label>
+            <label class="switch-row">
+                <span>
+                    <strong>اجرا در شروع ویندوز</strong>
+                    <small>AltShift به‌صورت خودکار در System Tray اجرا می‌شود.</small>
+                </span>
+                <input type="checkbox" id="startupToggle" class="switch"/>
+            </label>
+            <label class="switch-row">
+                <span>
+                    <strong>Shift را نادیده بگیر (مخصوص Caps Lock)</strong>
+                    <small>اگر هنگام تایپ Caps Lock یا Shift روشن بوده، حروف مثل حالت عادی تبدیل شوند؛ مثلاً «SALAM» به «سشمشئ» تبدیل می‌شود نه به اعراب.</small>
+                </span>
+                <input type="checkbox" id="shiftToggle" class="switch"/>
+            </label>
+        </section>
+
+        <footer class="footer">
+            <span>AltShift</span>
+            <span class="sep">•</span>
+            <span>نسخه ۱.۰</span>
+            <button class="btn ghost btn-quit" id="btnQuit" type="button" title="بستن کامل برنامه و حذف آیکن از System Tray">خروج کامل</button>
+        </footer>
+    </main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/main.js"></script>
+</body>
+</html>
