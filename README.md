@@ -4,7 +4,9 @@
 
 یک برنامه‌ی سبک ویندوز (System Tray) که با یک کلید میانبر، متن انتخاب‌شده را بین فارسی و انگلیسی جابه‌جا می‌کند. مثلاً «sghl nkdh» را به «سلام دنیا» و «سلام» را به «sghl» تبدیل می‌کند.
 
-![AltShift](icons/preview.png)
+<p align="center">
+  <img src="build/appicon.png" width="160" alt="AltShift"/>
+</p>
 
 ## ویژگی‌ها
 
@@ -67,7 +69,7 @@ internal/
   winplat/               Win32: RegisterHotKey، SendInput، Clipboard
   startup/               ثبت اجرای خودکار در رجیستری ویندوز
 frontend/src/            رابط کاربری (HTML/CSS/JS خالص، بدون build step)
-icons/                   مجموعه‌ی طراحی ایکون + اسکریپت تولید
+icons/                   طراحی‌های ایکون + اسکریپت تولید (ایکون فعال: 03-bilingual-glyphs-dark)
 build/                   فایل‌های ساخت Wails و خروجی exe
 ```
 
