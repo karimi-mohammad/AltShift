@@ -69,7 +69,7 @@ internal/
   winplat/               Win32: RegisterHotKey، SendInput، Clipboard
   startup/               ثبت اجرای خودکار در رجیستری ویندوز
 frontend/src/            رابط کاربری (HTML/CSS/JS خالص، بدون build step)
-icons/                   طراحی‌های ایکون + اسکریپت تولید (ایکون فعال: 03-bilingual-glyphs-dark)
+icons/                   ایکون انتخاب‌شده (03-bilingual-glyphs-dark) + اسکریپت تولید
 build/                   فایل‌های ساخت Wails و خروجی exe
 ```
 
